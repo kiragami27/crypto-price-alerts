@@ -1,0 +1,9 @@
+{
+  "cron_schedule": "*/5 * * * *",
+  "alert_on_24h_change_pct": 5,
+  "watchlist": [
+    { "id": "bitcoin", "symbol": "btc", "alert_above": 150000, "alert_below": 60000 },
+    { "id": "ethereum", "symbol": "eth", "alert_above": 8000, "alert_below": 2000 },
+    { "id": "solana", "symbol": "sol", "alert_above": 500, "alert_below": 80 }
+  ]
+}

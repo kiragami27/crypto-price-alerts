@@ -1,0 +1,15 @@
+{
+  "name": "crypto-price-alerts",
+  "version": "1.0.0",
+  "description": "Scheduled crypto price monitor with threshold alerts — CoinGecko API + node-cron, optional Telegram notifications",
+  "main": "monitor.js",
+  "scripts": {
+    "start": "node monitor.js",
+    "check": "node monitor.js --once"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.0.0",
+    "node-cron": "^3.0.0"
+  }
+}
